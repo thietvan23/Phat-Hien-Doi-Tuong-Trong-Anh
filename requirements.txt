@@ -1,0 +1,6 @@
+torch==2.8.0
+torchvision==0.23.0
+numpy==2.2.4
+pillow==11.3.0
+matplotlib==3.11.2
+pycocotools==2.0.11
