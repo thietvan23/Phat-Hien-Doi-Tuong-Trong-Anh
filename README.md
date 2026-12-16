@@ -43,6 +43,12 @@ python src/predict.py --image "samples/test.jpg" --threshold 0.7 --output runs/t
 |---|---:|---:|---:|---:|
 | Faster R-CNN ResNet-50 FPN | 10 | 0,9935 | 0,9115 | 0,8003 |
 
+Khi chạy lại trên CPU với trọng số đã lưu, cả ba chỉ số COCO đều khớp với CSV gốc. Ở ngưỡng điểm 0,5 và IoU 0,5, mô hình phát hiện đúng **112 trong 113 người** và tạo thêm 17 khung thừa trên 50 ảnh.
+
+| Precision | Recall | IoU trung bình của 112 cặp đúng |
+|---:|---:|---:|
+| 0,8682 | 0,9912 | 0,8942 |
+
 | Loss trung bình theo epoch | Precision và Recall tại IoU = 0,50 |
 |:---:|:---:|
 | ![Loss theo epoch](results/loss.png) | ![Đường Precision–Recall](results/precision_recall.png) |

@@ -101,7 +101,7 @@ def save_results(evaluator, count, output_dir):
     output_dir.mkdir(parents=True, exist_ok=True)
     mean_ap, ap50, ap75 = evaluator.stats[:3]
     with (output_dir / f"ket_qua_{count}_anh.csv").open("w", encoding="utf-8-sig", newline="") as file:
-        writer = csv.writer(file)
+        writer = csv.writer(file, lineterminator="\n")
         writer.writerow(["Mô hình", "Số ảnh kiểm tra", "AP50", "AP75", "mAP@0.50:0.95"])
         writer.writerow(["Faster R-CNN", count, ap50, ap75, mean_ap])
 
